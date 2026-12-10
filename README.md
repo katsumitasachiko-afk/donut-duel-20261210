@@ -32,9 +32,8 @@ the 1,000-character gate ceiling. Without that final LF, the recipe text is
 
 ## Coordinator setup
 
-The supplied research and requirements do not specify the GitHub owner. Before
-submission, replace `{owner}` in both badge image URLs with the actual repository
-owner; unresolved badge placeholders fail the README check.
+The badge image URLs above already name the actual repository owner
+(katsumitasachiko-afk); no placeholders remain.
 
 Set the repository About website to
 <https://make.fun/bounty/u-rainaaprilia-donut-duel-recipes-go-head-to-head-634fb6f7>
